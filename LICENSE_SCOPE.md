@@ -6,4 +6,4 @@ MIT does not apply to data/ (including observations, prediction tables and archi
 
 AURN and documented LAQN API observations retain their Open Government Licence attribution and terms. NOAA, Open-Meteo and Copernicus sources are separately credited in docs/LICENSING_AND_ATTRIBUTION.md. No third-party data is represented as original code, and no provider endorsement is implied. No MIT grant is made for the entire repository.
 
-The repository owner's public GitHub handle is used for the code copyright notice; no private email, telephone number, school or local username is added. Publication remains subject to the owner's approval of the staged file list.
+The repository owner's public GitHub handle is used for the code copyright notice; no private email, telephone number, school or local username is added. The staged file list was approved for publication and is available at https://github.com/advaitc31/AirQualityForecastExperiment . The initial public data-release commit is https://github.com/advaitc31/AirQualityForecastExperiment/commit/a299dd700c09b46111dd78e912236d6e1c3273cf .
