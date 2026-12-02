@@ -32,7 +32,7 @@ This is a retrospective evaluation. Historical reanalysis does not establish rea
 
 Raw source archives, full training inputs, alternative-seed/algorithm predictions, large intermediate files, manuscripts, correspondence and private environment files are excluded. See `docs/REPRODUCTION.md` and `docs/DATA_DOWNLOADS.md`. This package reproduces saved-forecast metrics offline; it does not claim an independently reproduced full raw-data-to-trained-model pipeline.
 
-Prepared for the existing [AirQualityForecastExperiment repository](https://github.com/advaitc31/AirQualityForecastExperiment). No changes have been pushed by this preparation workflow.
+Public repository: https://github.com/advaitc31/AirQualityForecastExperiment . The initial public data-release commit is https://github.com/advaitc31/AirQualityForecastExperiment/commit/a299dd700c09b46111dd78e912236d6e1c3273cf .
 
 ## Code and data licences
 
