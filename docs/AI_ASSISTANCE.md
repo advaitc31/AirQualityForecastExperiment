@@ -1,0 +1,9 @@
+# ChatGPT and Codex assistance
+
+The project history records OpenAI ChatGPT/Codex assistance with analysis-code development, computational checks, figure generation and manuscript drafting. The preserved project contains acquisition, timebase checks, forecasting, bootstrap analyses, geographic extension, algorithm/year/seed follow-ups and an exploratory recent-autocorrelation analysis. It does not provide a reliable line-by-line authorship log, so this disclosure does not claim that every line was independently written or checked by the author or assign exact prompts/models to historical files.
+
+For this ISRC preparation, Codex located saved forecasts, wrote the extraction and independent verification scripts, calculated the requested MAEs without training, checked reported gains under matching cohorts, inspected acquisition evidence, checked provider licensing pages, curated the publication folder, and drafted its documentation. The author is responsible for reviewing the analysis, deciding the code licence, approving publication and the final scientific claims.
+
+Checks performed for this package: 30 complete site/horizon rows; 247,540 matched forecast records; all three models on identical finite rows within each horizon; saved MAE and sample-count agreement; London original HC/HCW forecast parity at all five horizons; common-five-horizon weather-gain agreement; geographic pairwise 12-minus-1 contrast agreement; independent standard-library MAE recalculation; explicit rejection tests; source and public-file SHA-256 checks; scan for personal information and credential patterns.
+
+These checks do not establish real-time data availability, causality, universal geographic generalization, or exact refitting from current data services. Original acquisition dates are not invented. No synthetic observations, invented forecasts or newly fitted models were used to complete the requested table.

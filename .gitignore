@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+.cdsapirc
+.aws/
+private/
+local_data/
+recomputed*/
+research_code/**/data/
+research_code/**/results/
+*.log

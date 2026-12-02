@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rows": 30,
+  "checks": 144,
+  "mismatches": [],
+  "prediction_rows": 247540,
+  "retrained": false,
+  "missing_required_predictions": []
+}

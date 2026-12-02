@@ -1,0 +1,242 @@
+[
+  {
+    "file": "PLYM_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/PLYM_2021.RData",
+    "sha256": "bbf48f4c90830c5ea9aed5f9d78048bd70f39b1acca631ba17a7e8ef8edbfb07",
+    "bytes": 502419
+  },
+  {
+    "file": "PLYM_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/PLYM_2022.RData",
+    "sha256": "b3396e7274c369988c9cb179663568c6feed4badc2eb7e0df1401162e2530923",
+    "bytes": 448117
+  },
+  {
+    "file": "PLYM_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/PLYM_2023.RData",
+    "sha256": "1ef52f1166e6d37dba67d2522204c65e903ae23756af4df8e41c37b1ecda7ced",
+    "bytes": 446354
+  },
+  {
+    "file": "PLYM_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/PLYM_2024.RData",
+    "sha256": "ff0086574b48347f4585f6aa8e1eba51450fe08b76e30799cc56917deec161c7",
+    "bytes": 440550
+  },
+  {
+    "file": "PLYM_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/PLYM_2025.RData",
+    "sha256": "d851c0faaf850962b2d1bc9afea2bd465f13bf75ef567d6299333fcecfe7407a",
+    "bytes": 425839
+  },
+  {
+    "file": "ED3_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/ED3_2021.RData",
+    "sha256": "1eeb24214d7629dcac3e0750951459ed3f7f408c5972e22d46cfa6f795a5b001",
+    "bytes": 644807
+  },
+  {
+    "file": "ED3_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/ED3_2022.RData",
+    "sha256": "e8fd986de953792237095e485af54d52012dd9e3ef56f7d3b647517eaccd932b",
+    "bytes": 677908
+  },
+  {
+    "file": "ED3_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/ED3_2023.RData",
+    "sha256": "1424a1a74f5c0f0a3eb7b41eff596a3c57648195a8579466186fc3fbbdce692e",
+    "bytes": 701195
+  },
+  {
+    "file": "ED3_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/ED3_2024.RData",
+    "sha256": "edab56c739f2e44aadc74e8706b2ca779ab064659fbbfedff1c721a211d93669",
+    "bytes": 654962
+  },
+  {
+    "file": "ED3_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/ED3_2025.RData",
+    "sha256": "7d7b70d8875b1e61d3440ecd2697bcdd2128ffaaf4e7657c422e73e9686aa931",
+    "bytes": 682825
+  },
+  {
+    "file": "NO12_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NO12_2021.RData",
+    "sha256": "fe01495ec25c72f9d097292b291a523e47ad69ce1cce7a7efc8ef426133468d4",
+    "bytes": 425283
+  },
+  {
+    "file": "NO12_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NO12_2022.RData",
+    "sha256": "beea57d996c89b42cb09cef7d3fd47f18a80bb23e223cf7dd43942654c1345d9",
+    "bytes": 441762
+  },
+  {
+    "file": "NO12_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NO12_2023.RData",
+    "sha256": "2c5959ba7bf83f9920b0dead452cbe4f18e086eed0f5e36faad61f3748589ed1",
+    "bytes": 409303
+  },
+  {
+    "file": "NO12_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NO12_2024.RData",
+    "sha256": "2567d90126f44789e31ccced135c033cd234e8ef9dae6db40c1006df8ffbc46b",
+    "bytes": 405296
+  },
+  {
+    "file": "NO12_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NO12_2025.RData",
+    "sha256": "bbac9baa84d1e484aa585e6a239680d52d736788fe4a2d71057b91310412eae4",
+    "bytes": 445928
+  },
+  {
+    "file": "TRAN_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/TRAN_2021.RData",
+    "sha256": "1a2d0da3df1a8e5b1c14b4c450fee6c0648c0e5c2fb30bba96658fc0d3b5ee1a",
+    "bytes": 427677
+  },
+  {
+    "file": "TRAN_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/TRAN_2022.RData",
+    "sha256": "eca81a850655c09e7e91420a3b5a10268fc27c51032e2e2a67e599cc235812d6",
+    "bytes": 434700
+  },
+  {
+    "file": "TRAN_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/TRAN_2023.RData",
+    "sha256": "c6625a59ad04f05225710138ad312104fce23497b5b6d5f6a83bc13cfb6879cc",
+    "bytes": 431479
+  },
+  {
+    "file": "TRAN_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/TRAN_2024.RData",
+    "sha256": "60fe0f5b946b30571278caa4d9a948a7c1de3c7a53fa41112d5983942e1c4c10",
+    "bytes": 439641
+  },
+  {
+    "file": "TRAN_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/TRAN_2025.RData",
+    "sha256": "1aceb1c273223e98add383b8cf437dc51e0a8bae2dc4666d8594566e6fbae834",
+    "bytes": 434580
+  },
+  {
+    "file": "DERR_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/DERR_2021.RData",
+    "sha256": "daa38847e1c82a03e151e4c6c0bcf47c8e9cd20d70072206efa6c8970f316eab",
+    "bytes": 594124
+  },
+  {
+    "file": "DERR_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/DERR_2022.RData",
+    "sha256": "a77c5fd51039bcbadc7e212d7d2db442ec16b80603fcb3d2ad253fe36901c675",
+    "bytes": 604519
+  },
+  {
+    "file": "DERR_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/DERR_2023.RData",
+    "sha256": "f1fcee12cba1762e0ba6ab57d1b9307ff58e7fbb9cc182a3f9f5ff65596cee30",
+    "bytes": 543556
+  },
+  {
+    "file": "DERR_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/DERR_2024.RData",
+    "sha256": "7655ef6534f2a969f25dd3fb8c4c0d66affc396da2861fc75cf837313552c097",
+    "bytes": 593801
+  },
+  {
+    "file": "DERR_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/DERR_2025.RData",
+    "sha256": "8fc4f3f3547c5ded8f0e12381cac758a9e739875901e7c0bb34d51b215c14530",
+    "bytes": 609580
+  },
+  {
+    "file": "SOUT_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/SOUT_2021.RData",
+    "sha256": "0f5bc76ff76091ad22489f9b0a116bc23be4a462b8b6b6832bf056d6d9155762",
+    "bytes": 608256
+  },
+  {
+    "file": "SOUT_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/SOUT_2022.RData",
+    "sha256": "8100f84c8a861b693dcd767c8514542311a800c70f8b101eba23fd85f86d381b",
+    "bytes": 637297
+  },
+  {
+    "file": "SOUT_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/SOUT_2023.RData",
+    "sha256": "8bcc3ccc23cddfb428363a3194bd84f8ce4768564a59e23e58452a7b73079e2d",
+    "bytes": 647918
+  },
+  {
+    "file": "SOUT_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/SOUT_2024.RData",
+    "sha256": "92ab437d6258f39a6e39f536519a559595d33db71e325a0da1005a2f989c72ca",
+    "bytes": 610569
+  },
+  {
+    "file": "SOUT_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/SOUT_2025.RData",
+    "sha256": "3b5508a09d5a1d33073b75baa4843a27ed2687021e27f6a974a93da8017749a9",
+    "bytes": 626904
+  },
+  {
+    "file": "MID_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/MID_2021.RData",
+    "sha256": "3756faceb86c5b3784fd378cfa8dc9226201829d8a727bccdc0fee16adfe5c36",
+    "bytes": 592683
+  },
+  {
+    "file": "MID_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/MID_2022.RData",
+    "sha256": "a8c7fe67892138addd8e3433b53e753a15709475b5167a72e4fb33f7eedadf15",
+    "bytes": 583540
+  },
+  {
+    "file": "MID_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/MID_2023.RData",
+    "sha256": "a53cfceca71dc4ae45604aad05f49c6c0457d6083ed6b6b176e9cd74b991e665",
+    "bytes": 569729
+  },
+  {
+    "file": "MID_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/MID_2024.RData",
+    "sha256": "95e5374d9da48bc746f4575c64bfaccc1209d6c8b499c17a83f02d0642d67f79",
+    "bytes": 581481
+  },
+  {
+    "file": "MID_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/MID_2025.RData",
+    "sha256": "9defbb96fb7fa1dae1169963af1fbb362c5149186fc6b5e8e6294066b06a388e",
+    "bytes": 582690
+  },
+  {
+    "file": "NTN4_2021.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NTN4_2021.RData",
+    "sha256": "625153736697ac16643bdef93bafa5de01753150ea009cab0fb2a057bdc97c38",
+    "bytes": 372921
+  },
+  {
+    "file": "NTN4_2022.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NTN4_2022.RData",
+    "sha256": "33b1a44e31a238368b3b28f940294bb6187910c2a552f98123088fdf09d93af1",
+    "bytes": 377670
+  },
+  {
+    "file": "NTN4_2023.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NTN4_2023.RData",
+    "sha256": "2ef73718e230d6b88f50a84b9874d35ffd6959a3174e7067b59a081755ca9bee",
+    "bytes": 370295
+  },
+  {
+    "file": "NTN4_2024.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NTN4_2024.RData",
+    "sha256": "023386b099b904ca58cbb4bde682eccd9fbe53618fc040f9509576fdf2f704fc",
+    "bytes": 372774
+  },
+  {
+    "file": "NTN4_2025.RData",
+    "url": "https://uk-air.defra.gov.uk/openair/R_data/NTN4_2025.RData",
+    "sha256": "8e9d16607d7fa991ef458575948f09b5282178e3c42c001d0cbe93d04d955076",
+    "bytes": 368921
+  }
+]

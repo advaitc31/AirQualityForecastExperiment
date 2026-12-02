@@ -1,0 +1,78 @@
+[
+  {
+    "site": "PLYM",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.37167&longitude=-4.142361&start_date=2021-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Cprecipitation%2Cshortwave_radiation%2Cboundary_layer_height&models=era5&timezone=GMT&wind_speed_unit=ms&elevation=nan&cell_selection=nearest",
+    "file": "PLYM_era5.json",
+    "sha256": "ec5508f0023c0b01ebde5e9e29d3df5a773f5b49b065db19809c5332203ee695",
+    "latitude": 50.25,
+    "longitude": -4.25,
+    "units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "relative_humidity_2m": "%",
+      "surface_pressure": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0",
+      "precipitation": "mm",
+      "shortwave_radiation": "W/m\u00b2",
+      "boundary_layer_height": "m"
+    }
+  },
+  {
+    "site": "TRAN",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=53.37287&longitude=-3.022722&start_date=2021-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Cprecipitation%2Cshortwave_radiation%2Cboundary_layer_height&models=era5&timezone=GMT&wind_speed_unit=ms&elevation=nan&cell_selection=nearest",
+    "file": "TRAN_era5.json",
+    "sha256": "2cb68e7bfc689f11aefb8821424603b70400b76f17093e18be5533cf4d4c66e9",
+    "latitude": 53.25,
+    "longitude": -3.0,
+    "units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "relative_humidity_2m": "%",
+      "surface_pressure": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0",
+      "precipitation": "mm",
+      "shortwave_radiation": "W/m\u00b2",
+      "boundary_layer_height": "m"
+    }
+  },
+  {
+    "site": "DERR",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.002818&longitude=-7.331179&start_date=2021-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Cprecipitation%2Cshortwave_radiation%2Cboundary_layer_height&models=era5&timezone=GMT&wind_speed_unit=ms&elevation=nan&cell_selection=nearest",
+    "file": "DERR_era5.json",
+    "sha256": "801c577ccd1e88a2acc35e86db022f745479ed2c9af8db38534d03d6de347980",
+    "latitude": 55.0,
+    "longitude": -7.25,
+    "units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "relative_humidity_2m": "%",
+      "surface_pressure": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0",
+      "precipitation": "mm",
+      "shortwave_radiation": "W/m\u00b2",
+      "boundary_layer_height": "m"
+    }
+  },
+  {
+    "site": "SOUT",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=50.908173&longitude=-1.395757&start_date=2021-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Cprecipitation%2Cshortwave_radiation%2Cboundary_layer_height&models=era5&timezone=GMT&wind_speed_unit=ms&elevation=nan&cell_selection=nearest",
+    "file": "SOUT_era5.json",
+    "sha256": "63b61622cb7e6b8fb89973426746dce69e561e7eb5417d82875d41b53cae6278",
+    "latitude": 51.0,
+    "longitude": -1.5,
+    "units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "relative_humidity_2m": "%",
+      "surface_pressure": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0",
+      "precipitation": "mm",
+      "shortwave_radiation": "W/m\u00b2",
+      "boundary_layer_height": "m"
+    }
+  }
+]
