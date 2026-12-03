@@ -1,0 +1,190 @@
+[
+  {
+    "source": "results/development_predictions_revised_metrics.csv",
+    "sha256": "e5a46c9f1551543a70b0aae6037146a8c07a8b4b890dc4742871fda7add27851"
+  },
+  {
+    "source": "results/holdout_predictions_revised_annual_effects.csv",
+    "sha256": "192b7c43742b5732b94f78dd1d4e040326a591d24ba13a7eea926d91e708a96a"
+  },
+  {
+    "source": "results/holdout_predictions_revised_horizon_contrasts.csv",
+    "sha256": "0f9e8dad8d301c842dc347737a414a26ad9ee255342f095bd41247cce442ae25"
+  },
+  {
+    "source": "results/development_predictions_revised_effects.csv",
+    "sha256": "3d5687efc0c3da51a68d5fd41d5b9bec48578a05c126229c7b0185cc64e1b05a"
+  },
+  {
+    "source": "results/holdout_predictions_revised_annual_metrics.csv",
+    "sha256": "4cb750ac02c8ad0e064d0818a4de9c3afc196035dd8e661df65f2083d004176c"
+  },
+  {
+    "source": "results/holdout_predictions_revised_metrics.csv",
+    "sha256": "72dc67d73cef76f8effb362b9f4c2de74b9dad85a60848ad282fd6020841908f"
+  },
+  {
+    "source": "results/holdout_predictions_revised_effects.csv",
+    "sha256": "d635bcd0735eb3d079e56a72a1e138fcf7675ef4089cbf15bb5990ca13dd2dda"
+  },
+  {
+    "source": "extension_v3/results/replication_phase1_kc1_2024_contrasts.csv",
+    "sha256": "44f0df230d35bfa71c678b22ac0732f1fc610641c7700a6c1185fa15a25c04e7"
+  },
+  {
+    "source": "extension_v3/results/validation_2025_contrasts.csv",
+    "sha256": "bc8377da20dcbde310a98761972bca66b51c4c89194d556741a962b6dedbb3e7"
+  },
+  {
+    "source": "extension_v3/results/replication_phase1_independent_audit.json",
+    "sha256": "72cd2034aba0f6c4d62c1c2e57273ef3bb3dd4ac1cbf7c073e32fbe53405590c"
+  },
+  {
+    "source": "extension_v3/results/weather_source_comparison/annual_metrics.csv",
+    "sha256": "c95b16cb5c6e1372f4ebf91697174b3bafb4e10728d8c3515d4182222fb27292"
+  },
+  {
+    "source": "extension_v3/results/weather_source_comparison/paired_contrasts.csv",
+    "sha256": "a792828b54f567b69c4a413f1ce9124f82853949511209d95f834b30492fa0f8"
+  },
+  {
+    "source": "extension_v3/results/weather_source_comparison/quarterly_metrics.csv",
+    "sha256": "e39b9173854de75b8e4aa49ee6c88d9ab26d5e5c59e3f2e17570770a91902e82"
+  },
+  {
+    "source": "revision_v4/results/episode_metrics.csv",
+    "sha256": "ea60bcdce515de795d9058fdeea6a64fd8cc7443bf7604963b03e81383646317"
+  },
+  {
+    "source": "revision_v4/results/clock_block_audit.csv",
+    "sha256": "cbcfb4acb65a8a7ade31cbc023603300aee12122f263e924304e87fca0eeef8f"
+  },
+  {
+    "source": "revision_v4/results/new_model_contrasts.csv",
+    "sha256": "598ffee20998291d5027465c208b1d50bf461c86ddb954e059888ba6e3821abf"
+  },
+  {
+    "source": "revision_v4/results/latency_interactions.csv",
+    "sha256": "82371cb2daf6cbe5870c1b5e0b4d4debdbe09a884943fa3d2176de66da1aca16"
+  },
+  {
+    "source": "revision_v4/results/persistence_benchmarks.csv",
+    "sha256": "5cd646ac7fae07db9fc8d8483bff306e62eb919b8b43656f5e4c4c4871cbddfa"
+  },
+  {
+    "source": "revision_v4/results/baseline_parity.csv",
+    "sha256": "f349f6efdd13e0498720968298521a1276a77a98ab8a4c105bf368f307647b64"
+  },
+  {
+    "source": "revision_v4/results/common_horizon_contrasts.csv",
+    "sha256": "d5656fcbe469461cac53662af794ab6e770b711eb75a37f7cd579ae5d9ccb618"
+  },
+  {
+    "source": "revision_v4/results/new_model_metrics.csv",
+    "sha256": "180149ff2e3f04955cb52f7684a72dfb7565e520c3de621910c92f05aebe5c69"
+  },
+  {
+    "source": "revision_v4/results/factorial_contributions.csv",
+    "sha256": "345f74b0cefe70d9f6b759920fffb1480e8887136db92ad4419888553370ecad"
+  },
+  {
+    "source": "revision_v4/results/interpolation_effects.csv",
+    "sha256": "3499cdd8b06297f630d4895ea027e9576ef831a2fed892f91cd99d6c5ab17873"
+  },
+  {
+    "source": "revision_v4/results/episode_interactions.csv",
+    "sha256": "2ee38739f20a0a1cc80d2c610c31bbc4aa2178acba6adde1aae6af7dfaddc330"
+  },
+  {
+    "source": "revision_v4/results/common_horizon_metrics.csv",
+    "sha256": "a63b1ffb68f61b04a9b8bf5bbd3951419b03fbff9f315b905c632c32aa90e350"
+  },
+  {
+    "source": "revision_v4/results/daily_contrast_acf.csv",
+    "sha256": "bc28d4edb4afa1d872a6f3229410ef7c481629284c453f4335fd772db2a9f898"
+  },
+  {
+    "source": "extension_v7/results/quarter_metrics.csv",
+    "sha256": "fe9947bffe1b55e7962e2ada6edf9d65c8b8865838c6329088ad6100c45f9600"
+  },
+  {
+    "source": "extension_v7/results/primary_contrasts.csv",
+    "sha256": "e766c200b15b51c7c9c092e2817f1bccee27b6fa7a704cb3e45b96df4ff02e19"
+  },
+  {
+    "source": "extension_v7/results/seed_pooled.csv",
+    "sha256": "0fdcd0df06c386d1553d6d139a9d543da76f6b2b0fd0bc04e0469344ef1a34bf"
+  },
+  {
+    "source": "extension_v7/results/algorithm_differences.csv",
+    "sha256": "1e4976cacbbe25acf5a1e6232d3fea7476b21672626dbf89f56ef05a35d20ec0"
+  },
+  {
+    "source": "extension_v7/results/algorithm_dominance_differences.csv",
+    "sha256": "e7c6ca7a9ad15619194145b6eba5b14cd69c3d7dc9ef94c21680700090ec925d"
+  },
+  {
+    "source": "extension_v7/results/seed_summary.csv",
+    "sha256": "a9e93cdada1837f4c1e9786fd456069cfa343524026be259c9619a99dd503b7a"
+  },
+  {
+    "source": "extension_v7/results/seed_effects.csv",
+    "sha256": "201ff3ba5c72f1ce448169fd1056980113027308bbdb8e965315ffaaf72a4428"
+  },
+  {
+    "source": "extension_v7/results/common_horizon_effects.csv",
+    "sha256": "1b62fd160d8702e4be7f1280f6e70256879768ec2e0302133cdbbc88610ed875"
+  },
+  {
+    "source": "extension_v7/results/model_metrics.csv",
+    "sha256": "6593db085324fe216514f138af183c5a740ff9d8d8e24d21c091f97a24057124"
+  },
+  {
+    "source": "extension_v6/results/quarter_metrics.csv",
+    "sha256": "9cff7660c4a2f930c77ec3e0881ff586a7cd5ac6e861e3338b6155bd2ce6b8c1"
+  },
+  {
+    "source": "extension_v6/results/primary_contrasts.csv",
+    "sha256": "c70de425b15dc2697c19c34d9efb9fbf10457f4f093001e81a89eb23eace584e"
+  },
+  {
+    "source": "extension_v6/results/common_horizon_effects.csv",
+    "sha256": "2e12c23fe901e4c3999150110cd6525452927750f4ef4cabe1ed2c72f1caaa42"
+  },
+  {
+    "source": "extension_v6/results/model_metrics.csv",
+    "sha256": "a0089b5a131bab2a74d1665d2dd71e581dd5401d5af3bcc0e4346f44374e1195"
+  },
+  {
+    "source": "extension_v6/data/candidate_sites.csv",
+    "sha256": "c7141c212024fb1821cc981370f1c36301686ff60d74388d7775f8abf4403f21"
+  },
+  {
+    "source": "extension_v6/data/site_selection.csv",
+    "sha256": "ca95bf6cb343b0107c5c21625db21a793d1974f8ad014d731928f48d0abe5a93"
+  },
+  {
+    "source": "extension_v6/data/eligible_metadata.csv",
+    "sha256": "c0e856752f603596a49ab61fdf373ff32240badb5d94d5e76c89ab9626ed4798"
+  },
+  {
+    "source": "extension_v6/data/quarterly_coverage.csv",
+    "sha256": "1a29c5bd18ba50c1eaa54741350cfdf30b61ab03ac5e813fa6fec7e1905786e3"
+  },
+  {
+    "source": "extension_v8/results/cell_slopes.csv",
+    "sha256": "29c0d0e50849f23386b9bc342b5b38591b0f36c5d94dd489523983969c501b53"
+  },
+  {
+    "source": "extension_v8/results/calibration.csv",
+    "sha256": "af90d065ce91a82c66d7b367d52c4365ec110f0620edb1420393985e5379e435"
+  },
+  {
+    "source": "extension_v8/results/exposure_summary.csv",
+    "sha256": "ead61c1566c78b11b04879b43d62c0bf1d0b3908a7eca86d6fb3f8c6ce6df7c1"
+  },
+  {
+    "source": "extension_v8/results/pooled_slopes.csv",
+    "sha256": "6ce5671c155985f2a48b869f3e1e88b5aaa604fcf49b86afcde71f22cefd73ec"
+  }
+]

@@ -1,0 +1,9 @@
+site_id,site_name,location_type,latitude,longitude,parameter,Parameter_name,start_date,end_date,ratified_to,zone,agglomeration,local_authority,distance_london_km,candidate_rank,selected
+PLYM,Plymouth Centre,Urban Background,50.37167,-4.142361,O3,Ozone,1997-09-29,ongoing,2026-06-30,South West,,Plymouth,308.15061384202437,1.0,True
+ED3,Edinburgh St Leonards,Urban Background,55.945589,-3.182186,O3,Ozone,2003-11-24,ongoing,2026-06-30,Central Scotland,Edinburgh Urban Area,"Edinburgh, City of",533.5519065863276,2.0,False
+NO12,Norwich Lakenfields,Urban Background,52.614823,1.302686,O3,Ozone,2009-09-01,ongoing,2026-06-30,Eastern,,Norwich,157.7742177061429,3.0,False
+TRAN,Wirral Tranmere,Urban Background,53.37287,-3.022722,O3,Ozone,2000-05-14,ongoing,2026-06-30,North West & Merseyside,Birkenhead Urban Area,Wirral,286.2337345800819,4.0,True
+DERR,Derry Rosemount,Urban Background,55.002818,-7.331179,O3,Ozone,2016-03-21,ongoing,2026-06-30,Northern Ireland,,Derry and Strabane,617.1671661880731,5.0,True
+SOUT,Southampton Centre,Urban Background,50.908173,-1.395757,O3,Ozone,1994-01-04,ongoing,2026-06-30,South East,Southampton Urban Area,Southampton,110.3091218570136,6.0,True
+MID,Middlesbrough,Urban Background,54.569297,-1.220874,O3,Ozone,1995-04-21,ongoing,2026-06-30,North East,Teesside Urban Area,Middlesbrough,349.05611715189144,7.0,False
+NTN4,Northampton Spring Park,Urban Background,52.272257,-0.916605,O3,Ozone,2017-04-01,ongoing,2026-06-30,East Midlands,,Northampton,101.61334986019985,8.0,False

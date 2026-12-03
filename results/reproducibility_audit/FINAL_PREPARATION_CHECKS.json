@@ -1,0 +1,22 @@
+{
+  "original_zip_sha256": "ec79b20d0698855f7962928fbfca6d39c831d454dfb1cd95d7fc906038b99927",
+  "scientific_data_and_historical_code_files_unchanged": 436,
+  "acquisition_records_original_fields_preserved": 216,
+  "canonical_access_date_summary_rows": 8,
+  "forecast_refits": 0,
+  "original_archive_modified": false,
+  "pushed": false,
+  "full_pipeline_rerun": true,
+  "archive_tables": 41,
+  "manuscript_numeric_checks": 130,
+  "unit_tests_passed": 18,
+  "numeric_failures": 0,
+  "manuscript_objects_requested_but_absent": [
+    "Table 5",
+    "Table 6",
+    "Figure 1",
+    "Figure 2"
+  ],
+  "privacy_unresolved_findings": 0,
+  "licensing_new_unresolved_findings": 0
+}

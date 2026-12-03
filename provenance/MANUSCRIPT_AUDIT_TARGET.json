@@ -1,0 +1,20 @@
+{
+  "filename": "ISRC_Air_Quality_Revised_Minor_Revision_Anonymous_Access_Dates_Updated.docx",
+  "version": "Revised manuscript (minor revision, access dates updated), six tables and two embedded figures; verified 2026-12-03",
+  "sha256": "6942826bc326555962ac6468535b8db05391a9d7f3b00e2557aa95e8fe750234",
+  "author_copy_filename": "ISRC_Air_Quality_Revised_Minor_Revision_Access_Dates_Updated.docx",
+  "author_copy_sha256": "f3ffb6d34f40feb8aaa5a164d564ecbb979289bdfebf5d04441a246eb5286805",
+  "tables": 6,
+  "embedded_figures": 2,
+  "baseline_public_commit": "5f06f06d7b7eb5c01fbcbad05d6a1faf31e4000f",
+  "previous_target": {
+    "filename": "ISRC_Air_Quality_Manuscript_AnonymousCopy.docx",
+    "version": "Latest available submitted ISRC anonymous/author copies, confirmed by user; November 28 files",
+    "sha256": "1b238e23eca287df39739fabb2296d6d4aeec1158c196e484aa4940e01a1865c",
+    "tables": 4,
+    "embedded_figures": 0,
+    "baseline_public_commit": "5f06f06d7b7eb5c01fbcbad05d6a1faf31e4000f",
+    "author_copy_sha256": "de45988bfb0218e446e32e7fcc325704faf7634e88c952e6c9cf564c1ac16d16",
+    "requested_six_tables_two_figures_present": false
+  }
+}

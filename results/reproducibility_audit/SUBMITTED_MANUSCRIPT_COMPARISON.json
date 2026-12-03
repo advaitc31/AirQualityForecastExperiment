@@ -1,0 +1,25 @@
+{
+  "manuscripts": [
+    {
+      "filename": "ISRC_Air_Quality_Manuscript_AnonymousCopy.docx",
+      "sha256": "1b238e23eca287df39739fabb2296d6d4aeec1158c196e484aa4940e01a1865c",
+      "tables": 4,
+      "drawings": 0,
+      "media_files": 0,
+      "body_from_abstract_sha256": "86d41e392908bae09cf745e0aa90e09d7e6db0c1d1154c7ed1ed5fe3d3ace276",
+      "table_content_sha256": "fadcf55c8ba61c900af3f8d040fd3575764ed73faff34039364be21eb1910d29"
+    },
+    {
+      "filename": "ISRC_Air_Quality_Manuscript_AuthorCopy.docx",
+      "sha256": "de45988bfb0218e446e32e7fcc325704faf7634e88c952e6c9cf564c1ac16d16",
+      "tables": 4,
+      "drawings": 0,
+      "media_files": 0,
+      "body_from_abstract_sha256": "86d41e392908bae09cf745e0aa90e09d7e6db0c1d1154c7ed1ed5fe3d3ace276",
+      "table_content_sha256": "fadcf55c8ba61c900af3f8d040fd3575764ed73faff34039364be21eb1910d29"
+    }
+  ],
+  "identical_tables": true,
+  "identical_body_from_abstract": true,
+  "six_table_two_figure_version_present": false
+}

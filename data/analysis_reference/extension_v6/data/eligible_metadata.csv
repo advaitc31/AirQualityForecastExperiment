@@ -1,0 +1,33 @@
+site_id,site_name,location_type,latitude,longitude,parameter,Parameter_name,start_date,end_date,ratified_to,zone,agglomeration,local_authority,distance_london_km,candidate_rank
+PLYM,Plymouth Centre,Urban Background,50.37167,-4.142361,O3,Ozone,1997-09-29,ongoing,2026-06-30,South West,,Plymouth,308.15061384202437,1.0
+BORN,Bournemouth,Urban Background,50.73957,-1.826744,O3,Ozone,2003-02-27,ongoing,2026-06-30,South West,Bournemouth Urban Area,Bournemouth,145.79290530175362,
+SOUT,Southampton Centre,Urban Background,50.908173,-1.395757,O3,Ozone,1994-01-04,ongoing,2026-06-30,South East,Southampton Urban Area,Southampton,110.3091218570136,6.0
+BRS8,Bristol St Paul's,Urban Background,51.462839,-2.584482,O3,Ozone,2006-06-15,ongoing,2026-06-30,South West,Bristol Urban Area,"Bristol, City of",170.357995376199,
+CARD,Cardiff Centre,Urban Background,51.48178,-3.17625,O3,Ozone,1992-05-12,ongoing,2026-06-30,South Wales,Cardiff Urban Area,Cardiff,211.24559645737546,
+CWMC,Cwmbran Crownbridge,Urban Background,51.653819,-3.00637,O3,Ozone,2020-10-01,ongoing,2026-06-30,South Wales,,Torfaen,199.83311619087138,
+NTN4,Northampton Spring Park,Urban Background,52.272257,-0.916605,O3,Ozone,2017-04-01,ongoing,2026-06-30,East Midlands,,Northampton,101.61334986019983,8.0
+LEAM,Leamington Spa,Urban Background,52.28881,-1.533119,O3,Ozone,1996-07-26,ongoing,2026-06-30,West Midlands,,Warwick,130.4934510527581,
+COAL,Coventry Allesley,Urban Background,52.411628,-1.560189,O3,Ozone,2014-06-17,ongoing,2026-06-30,West Midlands,Coventry/Bedworth,Coventry,141.23142402399262,
+BMLD,Birmingham Ladywood,Urban Background,52.481346,-1.918235,O3,Ozone,2019-10-09,ongoing,2026-06-30,West Midlands,West Midlands Urban Area,Birmingham,164.25951005313064,
+WAL4,Walsall Woodlands,Urban Background,52.605641,-2.030371,O3,Ozone,2012-06-19,ongoing,2026-06-30,West Midlands,West Midlands Urban Area,Walsall,179.1219428414323,
+NO12,Norwich Lakenfields,Urban Background,52.614823,1.302686,O3,Ozone,2009-09-01,ongoing,2026-06-30,Eastern,,Norwich,157.77421770614293,3.0
+LECU,Leicester University,Urban Background,52.619904,-1.127182,O3,Ozone,2013-10-01,ongoing,2026-06-30,East Midlands,Leicester Urban Area,Leicester,142.12881108293905,
+STOK,Stoke-on-Trent Centre,Urban Background,53.02821,-2.175133,O3,Ozone,1997-03-11,ongoing,2026-06-30,West Midlands,The Potteries,Stoke on Trent,219.84847236960235,
+TRAN,Wirral Tranmere,Urban Background,53.37287,-3.022722,O3,Ozone,2000-05-14,ongoing,2026-06-30,North West & Merseyside,Birkenhead Urban Area,Wirral,286.2337345800819,4.0
+SHDG,Sheffield Devonshire Green,Urban Background,53.378622,-1.478096,O3,Ozone,2013-10-31,ongoing,2026-06-30,Yorkshire & Humberside,Sheffield Urban Area,Sheffield,228.1314214980436,
+MAN3,Manchester Piccadilly,Urban Background,53.48152,-2.237881,O3,Ozone,1995-12-18,ongoing,2026-06-30,North West & Merseyside,Greater Manchester Urban Area,Manchester,262.674531425508,
+ECCL,Salford Eccles,Urban Background,53.48481,-2.334139,O3,Ozone,1997-03-20,ongoing,2026-06-30,North West & Merseyside,Greater Manchester Urban Area,Salford,266.5767783758781,
+WIG5,Wigan Centre,Urban Background,53.54914,-2.638139,O3,Ozone,2004-10-08,ongoing,2026-06-30,North West & Merseyside,,Wigan,284.2591667652224,
+BAR3,Barnsley Gawber,Urban Background,53.56292,-1.510436,O3,Ozone,1997-07-07,ongoing,2026-06-30,Yorkshire & Humberside,,Barnsley,247.77898095089674,
+HUL2,Hull Freetown,Urban Background,53.74878,-0.341222,O3,Ozone,2002-11-06,ongoing,2026-06-30,Yorkshire & Humberside,Kingston upon Hull,"Kingston upon Hull, City of",250.47816015461004,
+PRES,Preston,Urban Background,53.76559,-2.680353,O3,Ozone,2000-06-06,ongoing,2026-06-30,North West & Merseyside,Preston Urban Area,Preston,305.2498901606937,
+LEED,Leeds Centre,Urban Background,53.80378,-1.546472,O3,Ozone,1993-01-04,ongoing,2026-06-30,Yorkshire & Humberside,West Yorkshire Urban Area,Leeds,273.51240191360694,
+BLC2,Blackpool Marton,Urban Background,53.80489,-3.007175,O3,Ozone,2005-06-14,ongoing,2026-06-30,North West & Merseyside,Blackpool Urban Area,Blackpool,321.63429543777573,
+MID,Middlesbrough,Urban Background,54.569297,-1.220874,O3,Ozone,1995-04-21,ongoing,2026-06-30,North East,Teesside Urban Area,Middlesbrough,349.05611715189144,7.0
+BEL2,Belfast Centre,Urban Background,54.59965,-5.928833,O3,Ozone,1992-03-08,ongoing,2026-06-30,Northern Ireland,Belfast Metropolitan Urban Area,Belfast,518.6288294340624,
+SUN2,Sunderland Silksworth,Urban Background,54.88361,-1.406878,O3,Ozone,2004-12-09,ongoing,2026-06-30,North East,,Sunderland,385.7930138807375,
+NEWC,Newcastle Centre,Urban Background,54.97825,-1.610528,O3,Ozone,1992-03-08,ongoing,2026-06-30,North East,Tyneside,Newcastle upon Tyne,399.173731360669,
+DERR,Derry Rosemount,Urban Background,55.002818,-7.331179,O3,Ozone,2016-03-21,ongoing,2026-06-30,Northern Ireland,,Derry and Strabane,617.1671661880731,5.0
+PEEB,Peebles,Urban Background,55.657472,-3.196527,O3,Ozone,2009-11-06,ongoing,2026-06-30,Scottish Borders,,Scottish Borders,504.6846436676016,
+GLKP,Glasgow Townhead,Urban Background,55.865782,-4.243631,O3,Ozone,2013-10-07,ongoing,2026-06-30,Central Scotland,Glasgow Urban Area,Glasgow City,555.858771131375,
+ED3,Edinburgh St Leonards,Urban Background,55.945589,-3.182186,O3,Ozone,2003-11-24,ongoing,2026-06-30,Central Scotland,Edinburgh Urban Area,"Edinburgh, City of",533.5519065863276,2.0

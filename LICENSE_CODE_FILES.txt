@@ -45,6 +45,7 @@ research_code/extension_v7/src/test_study.py
 research_code/extension_v8/src/audit_persistence.py
 research_code/extension_v8/src/study_persistence.py
 research_code/extension_v8/src/test_persistence.py
+research_code/latency_sensitivity.py
 research_code/revision_v4/src/analyze.py
 research_code/revision_v4/src/audit_outputs.py
 research_code/revision_v4/src/experiments.py
@@ -64,6 +65,13 @@ research_code/test.R
 research_code/tests/test_latency_sensitivity.py
 research_code/tests/test_pipeline.py
 research_code/tests/test_revision.py
+scripts/audit_manuscript_structure.py
+scripts/check_full_analysis.py
+scripts/check_revised_manuscript.py
 scripts/extract_from_original_archive.py
+scripts/prepare_full_analysis.py
+scripts/refresh_public_manifest.py
+scripts/reproduce_full_analysis.py
+scripts/test_full_analysis.py
 scripts/test_verification.py
 scripts/verify_results.py

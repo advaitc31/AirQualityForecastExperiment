@@ -1,0 +1,1689 @@
+{
+  "date": "2026-12-03",
+  "target": "Revised manuscript, six tables and two embedded figures (see provenance/MANUSCRIPT_AUDIT_TARGET.json)",
+  "tested_tree": "Clean copy of the release candidate (public baseline commit 5f06f06d7b7eb5c01fbcbad05d6a1faf31e4000f plus this update), excluding .git; the run left the copy byte-identical",
+  "tested_manifest_sha256": "69ef28b354e2f91d1371ad920431bc99631a34a6ab12e7d407178a447b4bd036",
+  "python": "3.13.9",
+  "packages": "requirements-reproduction.txt (numpy 2.5.4, pandas 2.3.3, scipy 1.18.1, scikit-learn 1.9.1, matplotlib 3.11.2)",
+  "forecast_models_refitted": false,
+  "data_or_results_changed": false,
+  "results": {
+    "mae_verification": {
+      "status": "PASS",
+      "site_horizon_rows": 30,
+      "matched_prediction_rows": 247540,
+      "algorithm": "RF seed 42",
+      "retrained": false,
+      "tolerance": 1e-09
+    },
+    "unit_tests": {
+      "standard_library_MAE": 5,
+      "analysis_integrity_and_statistics": 4,
+      "original_pipeline_revision_latency": 9,
+      "failures": 0,
+      "warnings": "14 existing NumPy timedelta deprecation warnings in original tests"
+    },
+    "full_reproduction_runtime_seconds": 138,
+    "archive_tables": {
+      "compared": 41,
+      "failures": 0,
+      "numeric_cells": 44164,
+      "max_absolute_difference": 3.352873534367973e-14
+    },
+    "earlier_numbering_manuscript_checks": {
+      "checks": 130,
+      "failures": 0
+    },
+    "revised_manuscript_checks": {
+      "author_copy": {
+        "checks": 267,
+        "failures": 0,
+        "docx_checked": true,
+        "docx_sha256": "f3ffb6d34f40feb8aaa5a164d564ecbb979289bdfebf5d04441a246eb5286805",
+        "by_object": {
+          "Figure 1": 3,
+          "Figure 2": 3,
+          "Structure": 2,
+          "Table 1": 6,
+          "Table 3": 24,
+          "Table 4": 121,
+          "Table 5": 30,
+          "Table 6": 14,
+          "Text": 64
+        }
+      },
+      "anonymous_copy": {
+        "checks": 267,
+        "failures": 0,
+        "docx_checked": true,
+        "docx_sha256": "6942826bc326555962ac6468535b8db05391a9d7f3b00e2557aa95e8fe750234",
+        "by_object": {
+          "Figure 1": 3,
+          "Figure 2": 3,
+          "Structure": 2,
+          "Table 1": 6,
+          "Table 3": 24,
+          "Table 4": 121,
+          "Table 5": 30,
+          "Table 6": 14,
+          "Text": 64
+        }
+      }
+    },
+    "figures_regenerated": {
+      "png": 6,
+      "svg": 5,
+      "manuscript_figure_1": "revision_v4/figures/Figure_1_common_horizon.png",
+      "manuscript_figure_2": "extension_v6/figures/Figure_S2_geographic_horizons.png"
+    }
+  },
+  "manuscript_editorial_notes": [
+    "Section 3.2 cites \"Figure S2\", which is not in the manuscript; the corresponding plot is manuscript Figure 2.",
+    "Section 7 says code and analysis archives can be provided on request, although much of that material is public in this repository.",
+    "Both copies begin with the line \"REVISED MANUSCRIPT — AUTHOR VERIFICATION REQUIRED\"."
+  ],
+  "checks": [
+    {
+      "object": "Text",
+      "check": "2.1 MY1 hourly timestamps",
+      "status": "PASS",
+      "detail": "computed=35064.0 expected=35064.0"
+    },
+    {
+      "object": "Text",
+      "check": "2.1 KC1 2025 hourly timestamps",
+      "status": "PASS",
+      "detail": "computed=8760.0 expected=8760.0"
+    },
+    {
+      "object": "Text",
+      "check": "2.1 KC1 observed ozone",
+      "status": "PASS",
+      "detail": "computed=8535.0 expected=8535.0"
+    },
+    {
+      "object": "Text",
+      "check": "2.1 KC1 coverage percent",
+      "status": "PASS",
+      "detail": "computed=97.43150684931507 expected=97.4"
+    },
+    {
+      "object": "Text",
+      "check": "2.1 selected four sites",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 development comparisons",
+      "status": "PASS",
+      "detail": "computed=160.0 expected=160.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 negative development gains",
+      "status": "PASS",
+      "detail": "computed=14.0 expected=14.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 development ozone minimum",
+      "status": "PASS",
+      "detail": "computed=-0.1900033531256465 expected=-0.19"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 development ozone maximum",
+      "status": "PASS",
+      "detail": "computed=2.7447020986537014 expected=2.745"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm25 / n_matched_origins",
+      "status": "PASS",
+      "detail": "computed=7144.0 expected=7144.0"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm25 / additional_weather_gain",
+      "status": "PASS",
+      "detail": "computed=0.0833602243458432 expected=0.083"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm25 / family_4_ci_7d_low",
+      "status": "PASS",
+      "detail": "computed=-0.1013390808294434 expected=-0.101"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm25 / family_4_ci_7d_high",
+      "status": "PASS",
+      "detail": "computed=0.2538606735589607 expected=0.254"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm10 / n_matched_origins",
+      "status": "PASS",
+      "detail": "computed=6895.0 expected=6895.0"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm10 / additional_weather_gain",
+      "status": "PASS",
+      "detail": "computed=0.0561759579560264 expected=0.056"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm10 / family_4_ci_7d_low",
+      "status": "PASS",
+      "detail": "computed=-0.2723353160201759 expected=-0.272"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 pm10 / family_4_ci_7d_high",
+      "status": "PASS",
+      "detail": "computed=0.2979858475495273 expected=0.298"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 o3 / n_matched_origins",
+      "status": "PASS",
+      "detail": "computed=7724.0 expected=7724.0"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 o3 / additional_weather_gain",
+      "status": "PASS",
+      "detail": "computed=0.647369680150011 expected=0.647"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 o3 / family_4_ci_7d_low",
+      "status": "PASS",
+      "detail": "computed=0.1524516315757774 expected=0.152"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 o3 / family_4_ci_7d_high",
+      "status": "PASS",
+      "detail": "computed=1.192160724304387 expected=1.192"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 no2 / n_matched_origins",
+      "status": "PASS",
+      "detail": "computed=7514.0 expected=7514.0"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 no2 / additional_weather_gain",
+      "status": "PASS",
+      "detail": "computed=-0.2971033811935186 expected=-0.297"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 no2 / family_4_ci_7d_low",
+      "status": "PASS",
+      "detail": "computed=-0.7393604856454655 expected=-0.739"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 MY1 no2 / family_4_ci_7d_high",
+      "status": "PASS",
+      "detail": "computed=0.1321478461095236 expected=0.132"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2024 / n",
+      "status": "PASS",
+      "detail": "computed=7679.0 expected=7679.0"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2024 / estimate",
+      "status": "PASS",
+      "detail": "computed=0.3968976517604833 expected=0.397"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2024 / ci7_low",
+      "status": "PASS",
+      "detail": "computed=-0.1455973705187887 expected=-0.146"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2024 / ci7_high",
+      "status": "PASS",
+      "detail": "computed=0.8717928850794261 expected=0.872"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2024 estimate",
+      "status": "PASS",
+      "detail": "computed=0.3968976517604833 expected=0.3968976517604832"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 corrected issue-clock audit ci7_low",
+      "status": "PASS",
+      "detail": "computed=-0.1455973705187887 expected=-0.14559737051878877"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 corrected issue-clock audit ci7_high",
+      "status": "PASS",
+      "detail": "computed=0.8717928850794261 expected=0.8717928850794261"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2025 / n",
+      "status": "PASS",
+      "detail": "computed=8175.0 expected=8175.0"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2025 / estimate",
+      "status": "PASS",
+      "detail": "computed=0.7464217325293879 expected=0.746"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2025 / ci7_low",
+      "status": "PASS",
+      "detail": "computed=0.2677055405806983 expected=0.268"
+    },
+    {
+      "object": "Table 3",
+      "check": "Table 3 KC1 2025 / ci7_high",
+      "status": "PASS",
+      "detail": "computed=1.2173916846489437 expected=1.217"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2025 estimate",
+      "status": "PASS",
+      "detail": "computed=0.7464217325293879 expected=0.7464217325293877"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2025 ci7_low",
+      "status": "PASS",
+      "detail": "computed=0.2677055405806983 expected=0.2677055405806984"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2025 ci7_high",
+      "status": "PASS",
+      "detail": "computed=1.2173916846489437 expected=1.2173916846489437"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2025 ci3_low",
+      "status": "PASS",
+      "detail": "computed=0.3048544868129004 expected=0.3048544868129003"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2025 ci3_high",
+      "status": "PASS",
+      "detail": "computed=1.1789859242329652 expected=1.1789859242329652"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2025 ci14_low",
+      "status": "PASS",
+      "detail": "computed=0.2574707641995556 expected=0.2574707641995555"
+    },
+    {
+      "object": "Text",
+      "check": "KC1 archived 2025 ci14_high",
+      "status": "PASS",
+      "detail": "computed=1.2022642300645656 expected=1.2022642300645656"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 proportional MY1_2024",
+      "status": "PASS",
+      "detail": "computed=4.291894911959566 expected=4.292"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 proportional significance MY1_2024",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 24h includes zero MY1_2024",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 proportional KC1_2024",
+      "status": "PASS",
+      "detail": "computed=-0.1356787235213902 expected=-0.136"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 proportional significance KC1_2024",
+      "status": "PASS",
+      "detail": "computed=0.0 expected=0.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 24h includes zero KC1_2024",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 proportional KC1_2025",
+      "status": "PASS",
+      "detail": "computed=1.960339106324992 expected=1.96"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 proportional significance KC1_2025",
+      "status": "PASS",
+      "detail": "computed=0.0 expected=0.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.1 24h includes zero KC1_2025",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF PLYM / effect",
+      "status": "PASS",
+      "detail": "computed=1.0782670310789473 expected=1.078"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF PLYM / family_low",
+      "status": "PASS",
+      "detail": "computed=0.4138240988249316 expected=0.414"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF PLYM / family_high",
+      "status": "PASS",
+      "detail": "computed=1.7400940669648597 expected=1.74"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF TRAN / effect",
+      "status": "PASS",
+      "detail": "computed=0.3431723198023744 expected=0.343"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF TRAN / family_low",
+      "status": "PASS",
+      "detail": "computed=-0.1206802248430266 expected=-0.121"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF TRAN / family_high",
+      "status": "PASS",
+      "detail": "computed=0.7650804693560193 expected=0.765"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF DERR / effect",
+      "status": "PASS",
+      "detail": "computed=0.3046825649396894 expected=0.305"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF DERR / family_low",
+      "status": "PASS",
+      "detail": "computed=-0.0948405951244189 expected=-0.095"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF DERR / family_high",
+      "status": "PASS",
+      "detail": "computed=0.7114190627635595 expected=0.711"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF SOUT / effect",
+      "status": "PASS",
+      "detail": "computed=1.0251217415291365 expected=1.025"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF SOUT / family_low",
+      "status": "PASS",
+      "detail": "computed=0.5321353242475907 expected=0.532"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF SOUT / family_high",
+      "status": "PASS",
+      "detail": "computed=1.5263863693263668 expected=1.526"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF Equal_site_mean / effect",
+      "status": "PASS",
+      "detail": "computed=0.6878109143375368 expected=0.688"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF Equal_site_mean / ci_low",
+      "status": "PASS",
+      "detail": "computed=0.4094047832587192 expected=0.409"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 RF Equal_site_mean / ci_high",
+      "status": "PASS",
+      "detail": "computed=0.9614049831993202 expected=0.961"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge PLYM / effect",
+      "status": "PASS",
+      "detail": "computed=0.1888918732488878 expected=0.189"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge PLYM / family_low",
+      "status": "PASS",
+      "detail": "computed=-0.3061572914786128 expected=-0.306"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge PLYM / family_high",
+      "status": "PASS",
+      "detail": "computed=0.6902112910500546 expected=0.69"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge TRAN / effect",
+      "status": "PASS",
+      "detail": "computed=-0.0528864210637831 expected=-0.053"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge TRAN / family_low",
+      "status": "PASS",
+      "detail": "computed=-0.3984980025802382 expected=-0.398"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge TRAN / family_high",
+      "status": "PASS",
+      "detail": "computed=0.2520127076837696 expected=0.252"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge DERR / effect",
+      "status": "PASS",
+      "detail": "computed=0.0758486727257082 expected=0.076"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge DERR / family_low",
+      "status": "PASS",
+      "detail": "computed=-0.1864145793709299 expected=-0.186"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge DERR / family_high",
+      "status": "PASS",
+      "detail": "computed=0.3349596798845927 expected=0.335"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge SOUT / effect",
+      "status": "PASS",
+      "detail": "computed=-0.0737217746364973 expected=-0.074"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge SOUT / family_low",
+      "status": "PASS",
+      "detail": "computed=-0.292402351674939 expected=-0.292"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge SOUT / family_high",
+      "status": "PASS",
+      "detail": "computed=0.1514871430733605 expected=0.151"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge Equal_site_mean / effect",
+      "status": "PASS",
+      "detail": "computed=0.0345330875685789 expected=0.035"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge Equal_site_mean / ci_low",
+      "status": "PASS",
+      "detail": "computed=-0.1550179870367523 expected=-0.155"
+    },
+    {
+      "object": "Table 5",
+      "check": "Table 5 Ridge Equal_site_mean / ci_high",
+      "status": "PASS",
+      "detail": "computed=0.2203784961814966 expected=0.22"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled 2025 HGB",
+      "status": "PASS",
+      "detail": "computed=0.8381513696314877 expected=0.838"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled adjusted positive 2025 HGB",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 HGB interval / family_low",
+      "status": "PASS",
+      "detail": "computed=0.494378538291793 expected=0.494"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 HGB interval / family_high",
+      "status": "PASS",
+      "detail": "computed=1.1821772266285424 expected=1.182"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled 2024 RF",
+      "status": "PASS",
+      "detail": "computed=0.689925654167822 expected=0.69"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled adjusted positive 2024 RF",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled 2024 HGB",
+      "status": "PASS",
+      "detail": "computed=0.9380274335991392 expected=0.938"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled adjusted positive 2024 HGB",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled 2024 Ridge",
+      "status": "PASS",
+      "detail": "computed=0.1215680695866433 expected=0.122"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 pooled adjusted positive 2024 Ridge",
+      "status": "PASS",
+      "detail": "computed=0.0 expected=0.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 positive site-seed contrasts",
+      "status": "PASS",
+      "detail": "computed=40.0 expected=40.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.2 site-seed count",
+      "status": "PASS",
+      "detail": "computed=40.0 expected=40.0"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 RF / n",
+      "status": "PASS",
+      "detail": "computed=8203.0 expected=8203.0"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 RF / mae_HC",
+      "status": "PASS",
+      "detail": "computed=15.03665726260842 expected=15.037"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 RF / mae_CW",
+      "status": "PASS",
+      "detail": "computed=14.086457414725972 expected=14.086"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 RF / mae_HCW",
+      "status": "PASS",
+      "detail": "computed=13.852565668651405 expected=13.853"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 RF / effect",
+      "status": "PASS",
+      "detail": "computed=0.9501998478824482 expected=0.95"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 RF / family_low",
+      "status": "PASS",
+      "detail": "computed=0.2173166304313279 expected=0.217"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 RF / family_high",
+      "status": "PASS",
+      "detail": "computed=1.69254244258712 expected=1.693"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 HGB / n",
+      "status": "PASS",
+      "detail": "computed=8203.0 expected=8203.0"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 HGB / mae_HC",
+      "status": "PASS",
+      "detail": "computed=14.982676795507748 expected=14.983"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 HGB / mae_CW",
+      "status": "PASS",
+      "detail": "computed=13.817056294002963 expected=13.817"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 HGB / mae_HCW",
+      "status": "PASS",
+      "detail": "computed=13.527232544449362 expected=13.527"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 HGB / effect",
+      "status": "PASS",
+      "detail": "computed=1.1656205015047858 expected=1.166"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 HGB / family_low",
+      "status": "PASS",
+      "detail": "computed=0.2560431169955249 expected=0.256"
+    },
+    {
+      "object": "Table 6",
+      "check": "Table 6 HGB / family_high",
+      "status": "PASS",
+      "detail": "computed=2.0341196367237417 expected=2.034"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 RF positive dominance count",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 RF Southampton 1h dominance",
+      "status": "PASS",
+      "detail": "computed=-5.0310636970316995 expected=-5.031"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 HGB positive dominance count",
+      "status": "PASS",
+      "detail": "computed=2.0 expected=2.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 HGB positive dominance locations",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 2024 Southampton positive dominance count",
+      "status": "PASS",
+      "detail": "computed=0.0 expected=0.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 delay MY1_2024 0",
+      "status": "PASS",
+      "detail": "computed=0.5214299461792248 expected=0.521"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 delay MY1_2024 3",
+      "status": "PASS",
+      "detail": "computed=-0.0785505720594513 expected=-0.079"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 delay KC1_2024 0",
+      "status": "PASS",
+      "detail": "computed=0.4607881867430647 expected=0.461"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 delay KC1_2024 3",
+      "status": "PASS",
+      "detail": "computed=-0.1101057944055077 expected=-0.11"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 delay KC1_2025 0",
+      "status": "PASS",
+      "detail": "computed=0.6322440526990366 expected=0.632"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 delay KC1_2025 3",
+      "status": "PASS",
+      "detail": "computed=-0.4562029114708064 expected=-0.456"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 negative adjusted delay changes",
+      "status": "PASS",
+      "detail": "computed=6.0 expected=6.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 autocorrelation RF 2024",
+      "status": "PASS",
+      "detail": "computed=0.0155027812778356 expected=0.016"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 autocorrelation RF 2025",
+      "status": "PASS",
+      "detail": "computed=0.0764266081253813 expected=0.076"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 autocorrelation adjusted intervals crossing zero",
+      "status": "PASS",
+      "detail": "computed=6.0 expected=6.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 MY1 ozone 12h overall gain",
+      "status": "PASS",
+      "detail": "computed=0.7021110774644502 expected=0.702"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 ozone episode high_target",
+      "status": "PASS",
+      "detail": "computed=0.2161841610838446 expected=0.216"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 ozone episode large_change",
+      "status": "PASS",
+      "detail": "computed=2.0927749927337738 expected=2.093"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 large-change interaction includes zero",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 interpolation intervals include zero",
+      "status": "PASS",
+      "detail": "computed=4.0 expected=4.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 richer weather helps some ozone",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 richer weather worsens some NO2",
+      "status": "PASS",
+      "detail": "computed=1.0 expected=1.0"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h1 n_matched",
+      "status": "PASS",
+      "detail": "computed=7851 manuscript=7851"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h1 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=4.054383489310102 manuscript=4.054"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h1 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.303001332553471 manuscript=9.303"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h1 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=4.007027008576192 manuscript=4.007"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h3 n_matched",
+      "status": "PASS",
+      "detail": "computed=7821 manuscript=7821"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h3 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=7.610630158524539 manuscript=7.611"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h3 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=10.113908945128681 manuscript=10.114"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h3 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=7.308236678241632 manuscript=7.308"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h6 n_matched",
+      "status": "PASS",
+      "detail": "computed=7793 manuscript=7793"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h6 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=10.180116213212953 manuscript=10.180"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h6 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=10.92401527216289 manuscript=10.924"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h6 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.67740522247519 manuscript=9.677"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h12 n_matched",
+      "status": "PASS",
+      "detail": "computed=7745 manuscript=7745"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h12 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=12.292552291099069 manuscript=12.293"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h12 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=12.136641320630588 manuscript=12.137"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h12 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.59044121363462 manuscript=11.590"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h24 n_matched",
+      "status": "PASS",
+      "detail": "computed=7658 manuscript=7658"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h24 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=12.60666954102013 manuscript=12.607"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h24 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=13.146261000045108 manuscript=13.146"
+    },
+    {
+      "object": "Table 4",
+      "check": "MY1 2024 h24 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=12.448633532710582 manuscript=12.449"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h1 n_matched",
+      "status": "PASS",
+      "detail": "computed=8279 manuscript=8279"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h1 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=4.322436761052014 manuscript=4.322"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h1 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=10.680151308404417 manuscript=10.680"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h1 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=4.13645720633246 manuscript=4.136"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h3 n_matched",
+      "status": "PASS",
+      "detail": "computed=8252 manuscript=8252"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h3 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=8.583958507023043 manuscript=8.584"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h3 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.09457522714055 manuscript=11.095"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h3 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=7.89857105021636 manuscript=7.899"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h6 n_matched",
+      "status": "PASS",
+      "detail": "computed=8230 manuscript=8230"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h6 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=11.807896748228574 manuscript=11.808"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h6 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=12.335712055041602 manuscript=12.336"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h6 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=10.690173375847177 manuscript=10.690"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h12 n_matched",
+      "status": "PASS",
+      "detail": "computed=8195 manuscript=8195"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h12 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=14.657631214422377 manuscript=14.658"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h12 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=14.25575696657066 manuscript=14.256"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h12 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=13.72409562750132 manuscript=13.724"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h24 n_matched",
+      "status": "PASS",
+      "detail": "computed=8157 manuscript=8157"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h24 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=15.509803204565678 manuscript=15.510"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h24 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=15.400974220071223 manuscript=15.401"
+    },
+    {
+      "object": "Table 4",
+      "check": "KC1 2025 h24 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=15.18736319020307 manuscript=15.187"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h1 n_matched",
+      "status": "PASS",
+      "detail": "computed=8182 manuscript=8182"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h1 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=4.77189523932624 manuscript=4.772"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h1 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.53299681090339 manuscript=11.533"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h1 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=4.620426481324547 manuscript=4.620"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h3 n_matched",
+      "status": "PASS",
+      "detail": "computed=8135 manuscript=8135"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h3 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=8.961653742907574 manuscript=8.962"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h3 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.680035399085826 manuscript=11.680"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h3 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=8.25763079840622 manuscript=8.258"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h6 n_matched",
+      "status": "PASS",
+      "detail": "computed=8122 manuscript=8122"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h6 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=12.286846530513296 manuscript=12.287"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h6 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=12.87674710877265 manuscript=12.877"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h6 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=10.945474750518727 manuscript=10.945"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h12 n_matched",
+      "status": "PASS",
+      "detail": "computed=8111 manuscript=8111"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h12 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=15.123776160417147 manuscript=15.124"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h12 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=14.48299338512874 manuscript=14.483"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h12 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=13.900871773957784 manuscript=13.901"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h24 n_matched",
+      "status": "PASS",
+      "detail": "computed=8122 manuscript=8122"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h24 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=16.141982332398413 manuscript=16.142"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h24 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=15.750811324232291 manuscript=15.751"
+    },
+    {
+      "object": "Table 4",
+      "check": "PLYM 2025 h24 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=15.310406703835065 manuscript=15.310"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h1 n_matched",
+      "status": "PASS",
+      "detail": "computed=8569 manuscript=8569"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h1 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=3.9375282618231378 manuscript=3.938"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h1 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.449334348062656 manuscript=9.449"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h1 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=3.8769133228260406 manuscript=3.877"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h3 n_matched",
+      "status": "PASS",
+      "detail": "computed=8530 manuscript=8530"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h3 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=7.508020630931846 manuscript=7.508"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h3 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.921002580043586 manuscript=9.921"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h3 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=7.145210520189986 manuscript=7.145"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h6 n_matched",
+      "status": "PASS",
+      "detail": "computed=8517 manuscript=8517"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h6 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=10.135581755782898 manuscript=10.136"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h6 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.034346720389335 manuscript=11.034"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h6 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.52952144587506 manuscript=9.530"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h12 n_matched",
+      "status": "PASS",
+      "detail": "computed=8498 manuscript=8498"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h12 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=12.335772160547792 manuscript=12.336"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h12 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=13.012148520799471 manuscript=13.012"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h12 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.927919531184374 manuscript=11.928"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h24 n_matched",
+      "status": "PASS",
+      "detail": "computed=8504 manuscript=8504"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h24 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=13.211468153133927 manuscript=13.211"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h24 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=13.469917312333644 manuscript=13.470"
+    },
+    {
+      "object": "Table 4",
+      "check": "TRAN 2025 h24 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=13.091685396918573 manuscript=13.092"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h1 n_matched",
+      "status": "PASS",
+      "detail": "computed=8460 manuscript=8460"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h1 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=3.7558512636707255 manuscript=3.756"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h1 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=8.541342591100666 manuscript=8.541"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h1 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=3.661373855495223 manuscript=3.661"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h3 n_matched",
+      "status": "PASS",
+      "detail": "computed=8429 manuscript=8429"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h3 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=6.994935408856752 manuscript=6.995"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h3 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.220042204489186 manuscript=9.220"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h3 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=6.605602678606298 manuscript=6.606"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h6 n_matched",
+      "status": "PASS",
+      "detail": "computed=8413 manuscript=8413"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h6 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=9.257293612413791 manuscript=9.257"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h6 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.958161606945382 manuscript=9.958"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h6 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=8.685249790806784 manuscript=8.685"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h12 n_matched",
+      "status": "PASS",
+      "detail": "computed=8395 manuscript=8395"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h12 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=11.093694318195604 manuscript=11.094"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h12 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.322964526886356 manuscript=11.323"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h12 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=10.694514798220569 manuscript=10.695"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h24 n_matched",
+      "status": "PASS",
+      "detail": "computed=8380 manuscript=8380"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h24 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=11.475425166504252 manuscript=11.475"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h24 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.747560093942424 manuscript=11.748"
+    },
+    {
+      "object": "Table 4",
+      "check": "DERR 2025 h24 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.23855093492386 manuscript=11.239"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h1 n_matched",
+      "status": "PASS",
+      "detail": "computed=8494 manuscript=8494"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h1 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=5.587962929780291 manuscript=5.588"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h1 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=10.648735033257468 manuscript=10.649"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h1 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=5.394283091558083 manuscript=5.394"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h3 n_matched",
+      "status": "PASS",
+      "detail": "computed=8446 manuscript=8446"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h3 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=9.930054747173875 manuscript=9.930"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h3 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.239106591185818 manuscript=11.239"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h3 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=9.067932815868188 manuscript=9.068"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h6 n_matched",
+      "status": "PASS",
+      "detail": "computed=8429 manuscript=8429"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h6 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=12.94446296676376 manuscript=12.944"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h6 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=12.465024420653306 manuscript=12.465"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h6 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=11.361899061607065 manuscript=11.362"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h12 n_matched",
+      "status": "PASS",
+      "detail": "computed=8411 manuscript=8411"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h12 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=15.032932833857487 manuscript=15.033"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h12 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=14.04334010819896 manuscript=14.043"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h12 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=13.807313626935144 manuscript=13.807"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h24 n_matched",
+      "status": "PASS",
+      "detail": "computed=8412 manuscript=8412"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h24 HC_MAE",
+      "status": "PASS",
+      "detail": "computed=15.845907885833865 manuscript=15.846"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h24 CW_MAE",
+      "status": "PASS",
+      "detail": "computed=15.36753134253854 manuscript=15.368"
+    },
+    {
+      "object": "Table 4",
+      "check": "SOUT 2025 h24 HCW_MAE",
+      "status": "PASS",
+      "detail": "computed=15.211204332838303 manuscript=15.211"
+    },
+    {
+      "object": "Table 4",
+      "check": "row count",
+      "status": "PASS",
+      "detail": "30 rows"
+    },
+    {
+      "object": "Table 1",
+      "check": "geographic sites selected by coverage rule",
+      "status": "PASS",
+      "detail": "DERR,PLYM,SOUT,TRAN"
+    },
+    {
+      "object": "Table 1",
+      "check": "PLYM AURN ozone station",
+      "status": "PASS",
+      "detail": "Plymouth Centre; Urban Background; South West"
+    },
+    {
+      "object": "Table 1",
+      "check": "TRAN AURN ozone station",
+      "status": "PASS",
+      "detail": "Wirral Tranmere; Urban Background; North West & Merseyside"
+    },
+    {
+      "object": "Table 1",
+      "check": "DERR AURN ozone station",
+      "status": "PASS",
+      "detail": "Derry Rosemount; Urban Background; Northern Ireland"
+    },
+    {
+      "object": "Table 1",
+      "check": "SOUT AURN ozone station",
+      "status": "PASS",
+      "detail": "Southampton Centre; Urban Background; South East"
+    },
+    {
+      "object": "Table 1",
+      "check": "MY1 AURN classification",
+      "status": "PASS",
+      "detail": "Urban Traffic (manuscript wording: urban roadside)"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 MY1 no-delay common origins",
+      "status": "PASS",
+      "detail": "computed=7336"
+    },
+    {
+      "object": "Text",
+      "check": "3.3 MY1 no-delay contrast",
+      "status": "PASS",
+      "detail": "computed=0.5214299461792248"
+    },
+    {
+      "object": "Figure 1",
+      "check": "figure regenerated",
+      "status": "PASS",
+      "detail": "revision_v4/figures/Figure_1_common_horizon.png"
+    },
+    {
+      "object": "Figure 1",
+      "check": "plotted inputs match archived table",
+      "status": "PASS",
+      "detail": "revision_v4/results/common_horizon_metrics.csv"
+    },
+    {
+      "object": "Figure 2",
+      "check": "figure regenerated",
+      "status": "PASS",
+      "detail": "extension_v6/figures/Figure_S2_geographic_horizons.png"
+    },
+    {
+      "object": "Figure 2",
+      "check": "plotted inputs match archived table",
+      "status": "PASS",
+      "detail": "extension_v6/results/common_horizon_effects.csv"
+    },
+    {
+      "object": "Structure",
+      "check": "six tables",
+      "status": "PASS",
+      "detail": "6"
+    },
+    {
+      "object": "Structure",
+      "check": "two embedded figures",
+      "status": "PASS",
+      "detail": "2"
+    },
+    {
+      "object": "Figure 1",
+      "check": "embedded image matches regenerated PNG (mean abs grey difference < 4/255)",
+      "status": "PASS",
+      "detail": "1.378/255"
+    },
+    {
+      "object": "Figure 2",
+      "check": "embedded image matches regenerated PNG (mean abs grey difference < 4/255)",
+      "status": "PASS",
+      "detail": "1.501/255"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "independent_metric_and_timing_audit_pass",
+  "note": "Performed after phase-1 outcomes were examined: correct issue-day grouping is a documented reporting correction; never treat it as preregistered new evidence.",
+  "scope": "Retrospective; ERA5 release times and LAQN per-value ratification unverified; no operational claims.",
+  "rows": 312364,
+  "models_per_site_pollutant_horizon": 4,
+  "annual_metric_groups_verified": 40,
+  "original_quarter_groups_verified": 160,
+  "source_prediction_sha256": "93db86716a6e67f330c8ea027493aee169fdcd4a82dfcbf10f1cdf8985ac2d95",
+  "source_primary_sha256": "64203929e7528e242ebe1bf1a9e3895a0b91bf189369f564ef9d93a62fef2ab8",
+  "frozen_lock_verified": true,
+  "daily_and_quarterly_reporting_issue": "Original code grouped by pollutant-hour start; actual assumed issuance is one hour later. Correction affects bootstrap day counts and occasional quarterly assignment; not fitted forecasts.",
+  "primary_and_no2": [
+    {
+      "pollutant": "o3",
+      "n_common_origins": 7679,
+      "estimate_ug_m3": 0.3968976517604833,
+      "original_origin_start_ci_95": [
+        -0.15609795549861946,
+        0.8798601170728871
+      ],
+      "corrected_issue_day_ci_95": [
+        -0.14559737051878877,
+        0.8717928850794261
+      ],
+      "corrected_ci_excludes_zero": false,
+      "n_nonempty_days_original_clock": 362,
+      "n_nonempty_days_issue_clock": 361,
+      "n_calendar_days_original_clock": 367,
+      "n_calendar_days_issue_clock": 366
+    },
+    {
+      "pollutant": "no2",
+      "n_common_origins": 7761,
+      "estimate_ug_m3": 0.2616975814715936,
+      "original_origin_start_ci_95": [
+        -0.02485607694852856,
+        0.5453551725925586
+      ],
+      "corrected_issue_day_ci_95": [
+        -0.019623253732311517,
+        0.5272616273010975
+      ],
+      "corrected_ci_excludes_zero": false,
+      "n_nonempty_days_original_clock": 363,
+      "n_nonempty_days_issue_clock": 363,
+      "n_calendar_days_original_clock": 367,
+      "n_calendar_days_issue_clock": 366
+    }
+  ]
+}

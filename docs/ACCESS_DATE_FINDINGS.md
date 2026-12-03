@@ -21,6 +21,18 @@ Dates are UTC. An **acquisition date** documented by an original session is not 
 - The older AURN/NOAA work predates the October resubmission folder. `research_code/test.R` writes `Sys.time()` after both fresh download and cached reuse, so the October 17 manifest is not proof of a first acquisition. July 13 is not a first-download date for the exact October source files.
 - Observation years 2021–2025, ZIP/cache-directory dates, derived output dates, later GitHub commits and data-service page visits are **not** represented as original data acquisition dates.
 - The complete private forensic investigation also identifies local VS Code history records, terminal-session line numbers, Chrome download-record IDs, browser quarantine evidence and all 44 source hashes. Private filesystem paths and browser-profile metadata have deliberately not been published in this summary.
-- Original URL and source-hash references remain in `provenance/data_access_dates.csv`, `provenance/air_download_manifest.json`, `provenance/weather_manifest.json`, and `provenance/original_AURN_NOAA_source_manifest.csv`. The older CSV was compiled before this forensic recovery, so blank/uncertain date fields therein must be read together with this updated account.
+- Original URL and source-hash references remain in `provenance/data_access_dates.csv`, `provenance/air_download_manifest.json`, `provenance/weather_manifest.json`, and `provenance/original_AURN_NOAA_source_manifest.csv`. The per-file CSV now includes current confidence and supported acquisition windows from this account. Original status/note fields are retained in original_status/original_note; recorded_access_utc remains the original manifest timestamp, not a newly inferred transfer date.
 
 The repository documents retrospective forecasts and does not claim that source observations were operationally available at each forecast issue time.
+
+## Reproducibility audit, 2026-12-02
+
+This extension preserves the forensic findings already present in repository commit 5f06f06d7b7eb5c01fbcbad05d6a1faf31e4000f. It reconciles DATA_DOWNLOADS.md with them, without re-running the private browser/editor-history investigation or upgrading its confidence levels. No new source acquisition occurred. Original manifest evidence is preserved alongside explicitly labeled current findings. No per-file first-transfer timestamp is inferred from a group acquisition window.
+
+## Final publication synchronization
+
+provenance/ACCESS_DATE_SUMMARY.csv mirrors the eight source/evidence/confidence rows above. provenance/data_access_dates.csv now carries current evidence labels and supported acquisition windows, while preserving original_status, original_note and original recorded_access_utc. Group windows are explicitly marked as group evidence. Source download manifests, raw hashes and historical code remain unchanged as acquisition evidence. This synchronization adds no new forensic evidence and does not upgrade confidence.
+
+## Consistency with the revised manuscript (2026-12-03)
+
+The revised manuscript's "Data-access provenance" paragraph was compared with the table above. Its dates, time windows and confidence wording agree for all eight rows: KC1 October 27 and October 29; London ERA5 2021–2024 October 27 04:22:16–04:22:17 (strongly supported, exact transfer start/end not established); London ERA5 2025 completed browser download October 29 04:06:48–04:06:49 (archive absent for a new hash check); geographic AURN November 2 19:19:30–19:20:06; Open-Meteo November 3 00:18:18–00:19:12; July 13 project use and the unresolved October 17 cache timestamps for the early Marylebone AURN and Heathrow NOAA inputs. No new forensic evidence was gathered and no confidence level was changed.

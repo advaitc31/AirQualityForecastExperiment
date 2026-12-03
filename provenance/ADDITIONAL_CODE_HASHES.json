@@ -1,0 +1,9 @@
+[
+  {
+    "source": "latency_sensitivity.py",
+    "public_file": "research_code/latency_sensitivity.py",
+    "source_sha256": "1a531f3fa040c2addec9967de32e6f09d8b363ff2e0e53902e5e6fc47778e457",
+    "public_sha256": "1a531f3fa040c2addec9967de32e6f09d8b363ff2e0e53902e5e6fc47778e457",
+    "transformation": "verbatim copy; required by existing latency unit tests"
+  }
+]

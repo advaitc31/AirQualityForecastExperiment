@@ -1,0 +1,18 @@
+{
+  "files_scanned": 487,
+  "gzip_files_decompressed": 307,
+  "unresolved_findings": [],
+  "reviewed_false_positives": [
+    {
+      "file": "research_code/extension_v8/src/study_persistence.py",
+      "kind": "reviewed_false_positive_matrix_multiplication",
+      "count": 3
+    },
+    {
+      "file": "research_code/revision_v4/src/analyze.py",
+      "kind": "reviewed_false_positive_matrix_multiplication",
+      "count": 1
+    }
+  ],
+  "scope": "Pattern-based scan including decompressed data; no absolute guarantee against all possible secrets."
+}
